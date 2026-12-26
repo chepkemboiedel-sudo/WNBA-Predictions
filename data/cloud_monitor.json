@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-25T19:55:06.327Z",
+  "checked_at": "2026-12-26T00:09:18.912Z",
   "status": "failed",
   "error": "Backtest evaluation is failed, stale, or unverified; no improvement alert is permitted.",
   "reports": [
@@ -258,7 +258,7 @@
           "id": "4281929",
           "name": "Satou Sabally",
           "status": "Out",
-          "date": "2026-12-25T19:01Z",
+          "date": "2026-12-25T23:01Z",
           "detail": "Concussion",
           "comment": "out",
           "url": "https://www.espn.com/wnba/player/_/id/4281929/satou-sabally"
@@ -488,7 +488,7 @@
       ]
     }
   ],
-  "consecutive_failures": 155,
+  "consecutive_failures": 156,
   "failure_started_at": "2026-11-03T15:15:33.796Z",
   "delivered": [
     "injury-6842e24e2193b4edd602c16a",
