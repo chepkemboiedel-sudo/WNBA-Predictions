@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "checked_at": "2026-12-31T21:53:45.396Z",
+  "checked_at": "2027-01-01T02:47:36.959Z",
   "status": "failed",
-  "error": "Backtest evaluation is failed, stale, or unverified; no improvement alert is permitted.",
+  "error": "Wrong-season or invalid injury feed",
   "reports": [
     {
       "team": "Atlanta Dream",
@@ -488,7 +488,7 @@
       ]
     }
   ],
-  "consecutive_failures": 177,
+  "consecutive_failures": 178,
   "failure_started_at": "2026-11-03T15:15:33.796Z",
   "delivered": [
     "injury-6842e24e2193b4edd602c16a",
