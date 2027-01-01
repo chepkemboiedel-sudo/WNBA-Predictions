@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2027-01-01T11:16:15.510Z",
+  "checked_at": "2027-01-01T18:55:30.258Z",
   "status": "failed",
   "error": "Wrong-season or invalid injury feed",
   "reports": [
@@ -488,7 +488,7 @@
       ]
     }
   ],
-  "consecutive_failures": 179,
+  "consecutive_failures": 180,
   "failure_started_at": "2026-11-03T15:15:33.796Z",
   "delivered": [
     "injury-6842e24e2193b4edd602c16a",

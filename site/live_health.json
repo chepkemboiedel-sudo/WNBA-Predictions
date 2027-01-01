@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "checked_at": "2027-01-01T11:16:15.510Z",
+  "checked_at": "2027-01-01T18:55:30.258Z",
   "status": "failed",
   "error": "Wrong-season or invalid injury feed",
-  "consecutive_failures": 179,
+  "consecutive_failures": 180,
   "cadence": "hourly",
   "channel": "GitHub issues assigned to chepkemboiedel-sudo"
 }
